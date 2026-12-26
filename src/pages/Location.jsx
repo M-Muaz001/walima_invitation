@@ -5,8 +5,6 @@ import EventCard from '../components/EventCard'
 import weddingConfig from '../config/weddingConfig'
 
 const cardOrder = [
-  { key: 'mehndi', accent: 'burgundy' },
-  { key: 'barat', accent: 'gold' },
   { key: 'walima', accent: 'emerald' },
 ]
 
@@ -31,7 +29,7 @@ export default function Location() {
           <GoldDivider />
         </div>
         <p className="font-body text-sm text-ink/60">
-          Every detail for {weddingConfig.groomFirstName} &amp; {weddingConfig.brideFirstName}&rsquo;s celebrations,
+          Every detail for {weddingConfig.groomFirstName} &amp; {weddingConfig.brideFirstName}&rsquo;s Walima celebration,
           all in one place.
         </p>
       </motion.div>

@@ -24,7 +24,6 @@ export default function Walima({ onNext }) {
           <UtensilsCrossed className="h-7 w-7 text-gold-dark" strokeWidth={1.5} />
         </div>
 
-        <p className="font-body text-xs uppercase tracking-[0.4em] text-gold-dark/80">Event Three</p>
         <h2 className="mt-3 font-display text-4xl font-medium text-emerald sm:text-5xl">Walima</h2>
         <div className="mx-auto my-5 w-20">
           <GoldDivider />

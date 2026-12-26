@@ -11,9 +11,9 @@ export default function DateReveal({ onNext, onBack }) {
 
   const handleSaveDate = () => {
     addToCalendar({
-      title: `Wedding of ${weddingConfig.brideFirstName} & ${weddingConfig.groomFirstName}`,
-      description: 'Save the date for our wedding celebrations.',
-      location: weddingConfig.events.barat.address,
+      title: `Walima of ${weddingConfig.brideFirstName} & ${weddingConfig.groomFirstName}`,
+      description: 'Save the date for our Walima.',
+      location: weddingConfig.events.walima.address,
       startISO: weddingConfig.weddingDateISO,
       endHours: 5,
     })

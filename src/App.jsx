@@ -1,15 +1,13 @@
 import { useCallback, useRef } from 'react'
 import MusicToggle from './components/MusicToggle'
 import PageTransition from './components/PageTransition'
-import Barat from './pages/Barat'
 import DateReveal from './pages/DateReveal'
 import Dua from './pages/Dua'
 import Location from './pages/Location'
-import Mehndi from './pages/Mehndi'
 import Walima from './pages/Walima'
 import Welcome from './pages/Welcome'
 
-const PAGES = ['welcome', 'date', 'dua', 'mehndi', 'barat', 'walima', 'venues']
+const PAGES = ['welcome', 'date', 'dua', 'walima', 'venues']
 
 export default function App() {
   const pageRefs = useRef([])
@@ -63,7 +61,6 @@ export default function App() {
             <Dua onNext={() => goNext(2)} />
           </PageTransition>
         </section>
-
         <section
           ref={(el) => {
             pageRefs.current[3] = el
@@ -71,35 +68,13 @@ export default function App() {
           className="scroll-snap-align-start h-[100dvh]"
         >
           <PageTransition>
-            <Mehndi onNext={() => goNext(3)} />
+            <Walima onNext={() => goNext(3)} />
           </PageTransition>
         </section>
 
         <section
           ref={(el) => {
             pageRefs.current[4] = el
-          }}
-          className="scroll-snap-align-start h-[100dvh]"
-        >
-          <PageTransition>
-            <Barat onNext={() => goNext(4)} />
-          </PageTransition>
-        </section>
-
-        <section
-          ref={(el) => {
-            pageRefs.current[5] = el
-          }}
-          className="scroll-snap-align-start h-[100dvh]"
-        >
-          <PageTransition>
-            <Walima onNext={() => goNext(5)} />
-          </PageTransition>
-        </section>
-
-        <section
-          ref={(el) => {
-            pageRefs.current[6] = el
           }}
           className="scroll-snap-align-start min-h-[100dvh]"
         >

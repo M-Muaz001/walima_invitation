@@ -61,7 +61,7 @@ export default function Dua({ onNext }) {
           whileTap={{ scale: 0.97 }}
           className="mt-10 inline-flex items-center gap-2 rounded-full bg-gold px-9 py-3.5 font-body text-xs font-semibold uppercase tracking-[0.25em] text-emerald-deep shadow-gold transition-colors duration-300 hover:bg-gold-light"
         >
-          View Events →
+          View Walima →
         </motion.button>
       </motion.div>
     </div>

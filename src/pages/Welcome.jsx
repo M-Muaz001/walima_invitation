@@ -46,7 +46,7 @@ export default function Welcome({ onNext }) {
               </motion.div>
 
               <p className="font-body text-[11px] uppercase tracking-[0.4em] text-[#3F3933]">
-                Mendi &middot; Barat &middot; Walima
+                Walima
               </p>
 
               <h1 className="mt-5 font-display text-3xl font-medium leading-tight text-[#3F3933] sm:text-4xl">

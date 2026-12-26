@@ -23,28 +23,6 @@ const weddingConfig = {
   musicSrc: '/music/wedding.mp3',
 
   events: {
-    mehndi: {
-      name: 'Mehndi',
-      tagline: 'An evening of colour, dholki beats and henna traditions',
-      date: '9 January 2027',
-      day: 'Saturday',
-      time: '7:00 PM Onwards',
-      venue: 'Lahore',
-      address: 'House 1071, Block-A, LDA-Avenue 1',
-      mapsUrl: 'https://maps.app.goo.gl/15oNhvny6J5qXmRz6?g_st=iw',
-      isoDate: '2027-01-09T18:00:00+05:00',
-    },
-    barat: {
-      name: 'Barat',
-      tagline: 'The wedding ceremony uniting two families',
-      date: '10 January 2027',
-      day: 'Sunday',
-      time: '11:00 AM Onwards',
-      venue: 'Defence Orchard, DHA',
-      address: 'Defence Orchard, DHA, Multan, Punjab, Pakistan',
-      mapsUrl: 'https://maps.google.com/?q=Defence+Orchard+DHA+Multan',
-      isoDate: '2027-01-10T15:00:00+05:00',
-    },
     walima: {
       name: 'Walima',
       tagline: 'A reception to celebrate the newlyweds',
@@ -54,7 +32,7 @@ const weddingConfig = {
       venue: 'Aureum Marquee',
       address: 'Aureum Marquee, Near Beacon House University, Near Adda Plot, Lahore',
       mapsUrl: 'https://maps.app.goo.gl/8sqJLzhiDS8W1raj9?g_st=iw',
-      isoDate: '2027-01-11T19:00:00+05:00',
+      isoDate: '2027-01-11T18:00:00+05:00',
     },
   },
 }
